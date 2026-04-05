@@ -19,7 +19,7 @@ export default function GroupDetail() {
 
   useEffect(() => {
     fetchGroup();
-  }, [id]);
+  }, [id, user]);
 
   const fetchGroup = async () => {
     try {

@@ -92,7 +92,6 @@ export default function CreateGroup() {
                   value={formData.faculty}
                   onChange={handleChange}
                   placeholder="e.g. Faculty of Computing"
-                  required
                 />
               </div>
               
